@@ -1,0 +1,62 @@
+{
+  "image_id": "sample-scene-001",
+  "image_path": "../images/sample-scene.svg",
+  "image_width": 800,
+  "image_height": 500,
+  "annotation_type": "object_detection",
+  "coordinate_format": "xyxy_pixels",
+  "note": "These are demonstration annotations created for the bundled vector image sample-scene.svg. All coordinates and labels are self-authored and not derived from any client or production dataset.",
+  "objects": [
+    {
+      "id": 1,
+      "label": "coffee mug",
+      "category": "drinkware",
+      "bbox": [115, 245, 235, 340],
+      "attributes": {
+        "color": "blue",
+        "state": "upright",
+        "contents_visible": true
+      },
+      "confidence": 0.97
+    },
+    {
+      "id": 2,
+      "label": "book",
+      "category": "stationery",
+      "bbox": [310, 240, 490, 340],
+      "attributes": {
+        "color": "green",
+        "state": "closed",
+        "orientation": "horizontal",
+        "cover_lines_visible": true
+      },
+      "confidence": 0.96
+    },
+    {
+      "id": 3,
+      "label": "apple",
+      "category": "fruit",
+      "bbox": [575, 250, 665, 350],
+      "attributes": {
+        "color": "red",
+        "state": "whole",
+        "stem_visible": true,
+        "leaf_visible": true
+      },
+      "confidence": 0.98
+    },
+    {
+      "id": 4,
+      "label": "pencil",
+      "category": "stationery",
+      "bbox": [330, 178, 490, 222],
+      "attributes": {
+        "color": "yellow",
+        "state": "sharpened",
+        "orientation": "diagonal",
+        "eraser_visible": true
+      },
+      "confidence": 0.94
+    }
+  ]
+}

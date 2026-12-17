@@ -1,0 +1,63 @@
+&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500"&gt;
+  &lt;!-- Pale neutral background --&gt;
+  &lt;rect width="800" height="500" fill="#f5f0eb"/&gt;
+
+  &lt;!-- Wooden desk/table across lower portion --&gt;
+  &lt;rect x="0" y="300" width="800" height="200" fill="#8B6914" rx="2"/&gt;
+  &lt;rect x="0" y="300" width="800" height="8" fill="#A0782C" rx="2"/&gt;
+  &lt;!-- Wood grain lines --&gt;
+  &lt;line x1="50" y1="340" x2="750" y2="340" stroke="#7A5B10" stroke-width="1" opacity="0.4"/&gt;
+  &lt;line x1="30" y1="380" x2="770" y2="380" stroke="#7A5B10" stroke-width="1" opacity="0.3"/&gt;
+  &lt;line x1="60" y1="420" x2="740" y2="420" stroke="#7A5B10" stroke-width="1" opacity="0.3"/&gt;
+  &lt;line x1="40" y1="460" x2="760" y2="460" stroke="#7A5B10" stroke-width="1" opacity="0.2"/&gt;
+
+  &lt;!-- Blue coffee mug on left --&gt;
+  &lt;g id="mug"&gt;
+    &lt;!-- Mug body --&gt;
+    &lt;rect x="120" y="250" width="80" height="90" rx="6" fill="#3B7DD8"/&gt;
+    &lt;!-- Mug rim --&gt;
+    &lt;rect x="115" y="245" width="90" height="10" rx="4" fill="#2E6BC4"/&gt;
+    &lt;!-- Handle --&gt;
+    &lt;path d="M 200 270 Q 230 270 230 300 Q 230 330 200 330" fill="none" stroke="#2E6BC4" stroke-width="8" stroke-linecap="round"/&gt;
+    &lt;!-- Coffee inside --&gt;
+    &lt;ellipse cx="160" cy="255" rx="38" ry="6" fill="#5A3E2B"/&gt;
+  &lt;/g&gt;
+
+  &lt;!-- Closed green book in center --&gt;
+  &lt;g id="book"&gt;
+    &lt;!-- Book body --&gt;
+    &lt;rect x="310" y="240" width="180" height="100" rx="3" fill="#2E8B57"/&gt;
+    &lt;!-- Book spine --&gt;
+    &lt;rect x="310" y="240" width="12" height="100" rx="2" fill="#226B43"/&gt;
+    &lt;!-- Book pages (side) --&gt;
+    &lt;rect x="322" y="245" width="3" height="90" fill="#F5F5DC"/&gt;
+    &lt;!-- Title lines on cover --&gt;
+    &lt;line x1="350" y1="270" x2="460" y2="270" stroke="#1E6B3A" stroke-width="2"/&gt;
+    &lt;line x1="350" y1="285" x2="440" y2="285" stroke="#1E6B3A" stroke-width="1.5"/&gt;
+    &lt;line x1="350" y1="300" x2="420" y2="300" stroke="#1E6B3A" stroke-width="1"/&gt;
+  &lt;/g&gt;
+
+  &lt;!-- Red apple on right --&gt;
+  &lt;g id="apple"&gt;
+    &lt;!-- Apple body --&gt;
+    &lt;circle cx="620" cy="310" r="40" fill="#D32F2F"/&gt;
+    &lt;!-- Apple highlight --&gt;
+    &lt;ellipse cx="608" cy="295" rx="12" ry="16" fill="#E57373" opacity="0.5"/&gt;
+    &lt;!-- Apple stem --&gt;
+    &lt;line x1="620" y1="270" x2="622" y2="255" stroke="#5D4037" stroke-width="3" stroke-linecap="round"/&gt;
+    &lt;!-- Apple leaf --&gt;
+    &lt;ellipse cx="630" cy="258" rx="10" ry="5" fill="#4CAF50" transform="rotate(-20 630 258)"/&gt;
+  &lt;/g&gt;
+
+  &lt;!-- Small yellow pencil diagonally above book --&gt;
+  &lt;g id="pencil"&gt;
+    &lt;!-- Pencil body --&gt;
+    &lt;rect x="340" y="195" width="130" height="14" rx="2" fill="#FDD835" transform="rotate(-15 405 202)"/&gt;
+    &lt;!-- Pencil tip --&gt;
+    &lt;polygon points="470,192 485,198 470,204" fill="#FFCC80" transform="rotate(-15 405 202)"/&gt;
+    &lt;!-- Pencil lead --&gt;
+    &lt;polygon points="480,195 487,198 480,201" fill="#333" transform="rotate(-15 405 202)"/&gt;
+    &lt;!-- Eraser --&gt;
+    &lt;rect x="335" y="195" width="15" height="14" rx="2" fill="#E91E63" transform="rotate(-15 405 202)"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;
